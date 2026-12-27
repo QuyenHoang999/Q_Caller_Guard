@@ -1,0 +1,1688 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%@" : {
+
+    },
+    "%@ · %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ · %2$@"
+          }
+        }
+      }
+    },
+    "0901234567\n0987654321" : {
+
+    },
+    "About" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "About"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Giới thiệu"
+          }
+        }
+      }
+    },
+    "About description" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Caller Guard helps you block unwanted calls and identify callers directly on iOS using Apple's Call Directory Extension.\n\n• Block single numbers, number prefixes, or bulk lists.\n• Caller ID labeling to warn you on incoming calls without blocking.\n• Add notes, edit rules, and temporarily toggle rules on or off.\n• Fast incremental syncing with iOS, 100% offline — no contacts, call history, or personal data are ever collected or uploaded."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Caller Guard giúp bạn chặn cuộc gọi không mong muốn và gắn nhãn nhận diện người gọi trực tiếp trên iOS thông qua Call Directory Extension của Apple.\n\n• Chặn từng số, chặn theo đầu số hoặc nhập nhiều số cùng lúc.\n• Gắn nhãn Caller ID để hiển thị cảnh báo khi có cuộc gọi đến.\n• Ghi chú, chỉnh sửa và bật/tắt tạm thời từng quy tắc.\n• Đồng bộ nạp tăng dần nhanh gọn, hoạt động 100% ngoại tuyến — không thu thập hay gửi danh bạ, lịch sử cuộc gọi hoặc dữ liệu cá nhân ra bên ngoài."
+          }
+        }
+      }
+    },
+    "Action" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Action"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hành động"
+          }
+        }
+      }
+    },
+    "Add" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thêm"
+          }
+        }
+      }
+    },
+    "Add phone numbers or prefixes to block unwanted calls." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add phone numbers or prefixes to block unwanted calls."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thêm số điện thoại hoặc đầu số để chặn các cuộc gọi không mong muốn."
+          }
+        }
+      }
+    },
+    "Add SMS Filter" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add SMS Filter"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thêm bộ lọc SMS"
+          }
+        }
+      }
+    },
+    "Add spam keywords or senders to move junk SMS to Junk." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add spam keywords or senders to automatically move junk messages to Junk."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thêm từ khoá rác hoặc người gửi để tự động chuyển SMS rác vào mục Rác."
+          }
+        }
+      }
+    },
+    "Also filter blocked call numbers" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Also filter blocked call numbers"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lọc cả số trong Danh sách chặn"
+          }
+        }
+      }
+    },
+    "App Group not configured. Data cannot be shared with the Call Blocking extension." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chưa cấu hình App Group. App không thể gửi danh sách số chặn sang phần mở rộng."
+          }
+        }
+      }
+    },
+    "Backup" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Backup & Restore"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sao lưu & Khôi phục"
+          }
+        }
+      }
+    },
+    "Backup exported successfully." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Backup exported successfully."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đã xuất file sao lưu thành công."
+          }
+        }
+      }
+    },
+    "Block" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thêm chặn"
+          }
+        }
+      }
+    },
+    "Block Call" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Block Call"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chặn cuộc gọi"
+          }
+        }
+      }
+    },
+    "Block List" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Block List"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Danh sách chặn"
+          }
+        }
+      }
+    },
+    "Block list updated" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đã cập nhật danh sách chặn"
+          }
+        }
+      }
+    },
+    "Blocked" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đã chặn"
+          }
+        }
+      }
+    },
+    "Blocking is OFF. Enable: Settings > Apps > Phone > Call Blocking & Identification > Caller Guard" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đang tắt chặn cuộc gọi. Bật tại: Cài đặt ▸ Ứng dụng ▸ Điện thoại ▸ Chặn cuộc gọi & Nhận dạng ▸ Caller Guard"
+          }
+        }
+      }
+    },
+    "Blocking is ON" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đang bật chặn cuộc gọi"
+          }
+        }
+      }
+    },
+    "Blocks %lld numbers: +%@%@ – +%@%@" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sẽ chặn %1$lld số: +%2$@%3$@ – +%4$@%5$@"
+          }
+        }
+      }
+    },
+    "Bulk" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bulk"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nhiều số"
+          }
+        }
+      }
+    },
+    "Call & Prefix Blocker" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Call & Prefix Blocker"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chặn số & đầu số"
+          }
+        }
+      }
+    },
+    "Call Blocking" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Call Blocking"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chặn cuộc gọi"
+          }
+        }
+      }
+    },
+    "Caller ID" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Caller ID"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gắn nhãn"
+          }
+        }
+      }
+    },
+    "Caller ID Label" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Caller ID Label"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nhãn hiển thị khi gọi đến"
+          }
+        }
+      }
+    },
+    "Cancel" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Huỷ"
+          }
+        }
+      }
+    },
+    "Country Code" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Default Country Code"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mã quốc gia mặc định"
+          }
+        }
+      }
+    },
+    "Dark" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tối"
+          }
+        }
+      }
+    },
+    "Detected %lld valid numbers" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Detected %lld valid numbers"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Phát hiện %lld số hợp lệ"
+          }
+        }
+      }
+    },
+    "Disabled" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disabled"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đang tắt"
+          }
+        }
+      }
+    },
+    "Done" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Done"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xong"
+          }
+        }
+      }
+    },
+    "Edit Rule" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Edit Rule"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sửa quy tắc"
+          }
+        }
+      }
+    },
+    "Enable Call Blocking" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enable Call Blocking"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bật chặn cuộc gọi"
+          }
+        }
+      }
+    },
+    "Enable Call Blocking message" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Call Blocking is not enabled yet. Open Phone Settings and turn on Caller Guard under Call Blocking & Identification."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chặn cuộc gọi chưa được bật. Hãy mở Cài đặt Điện thoại và bật Caller Guard trong mục Chặn cuộc gọi & Nhận dạng."
+          }
+        }
+      }
+    },
+    "Enable in Phone Settings" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bật trong Cài đặt Điện thoại"
+          }
+        }
+      }
+    },
+    "Enable SMS Filter hint" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enable in Settings > Apps > Messages > Unknown & Spam > Caller Guard."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bật tại: Cài đặt ▸ Ứng dụng ▸ Tin nhắn ▸ Không xác định & Tin rác ▸ Caller Guard."
+          }
+        }
+      }
+    },
+    "Enabled" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enabled"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đang bật"
+          }
+        }
+      }
+    },
+    "Export Backup" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Export Backup (JSON)"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xuất sao lưu (JSON)"
+          }
+        }
+      }
+    },
+    "Export failed: %@" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Export failed: %@"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xuất sao lưu thất bại: %@"
+          }
+        }
+      }
+    },
+    "Extension error: %@" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lỗi phần mở rộng: %@"
+          }
+        }
+      }
+    },
+    "FAQ" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FAQ"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Câu hỏi thường gặp (FAQ)"
+          }
+        }
+      }
+    },
+    "FAQ 1 A" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Go to iOS Settings > Apps > Phone > Call Blocking & Identification and switch on Caller Guard. Note: Call Blocking only works on a real iPhone, not the Simulator."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vào Cài đặt > Ứng dụng > Điện thoại > Chặn cuộc gọi & Nhận dạng và gạt bật Caller Guard. Lưu ý: chỉ hoạt động trên iPhone thật."
+          }
+        }
+      }
+    },
+    "FAQ 1 Q" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1. How do I enable Call Blocking?"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1. Làm sao để bật chặn cuộc gọi?"
+          }
+        }
+      }
+    },
+    "FAQ 2 A" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iOS CallKit requires all blocked numbers to use international E.164 format (with country code, no leading 0). Caller Guard automatically replaces a leading 0 with your Default Country Code (e.g. 0901234567 → +84901234567)."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iOS CallKit bắt buộc mọi số chặn phải theo chuẩn quốc tế E.164 (có mã quốc gia, không có số 0 đầu). Caller Guard tự động đổi số 0 đầu theo Mã quốc gia mặc định (VD: 0901234567 → +84901234567)."
+          }
+        }
+      }
+    },
+    "FAQ 2 Q" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "2. Why do numbers include a country code (+84)?"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "2. Vì sao số điện thoại tự đổi sang mã quốc gia (+84)?"
+          }
+        }
+      }
+    },
+    "FAQ 3 A" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apple's Call Directory Extension does not support wildcards and has strict memory limits. Expanding more than 6 missing digits (10,000,000+ numbers) causes iOS to terminate the extension. Use prefixes with at most 6 missing digits for blocking (1,000,000 numbers) or 5 for Caller ID (100,000 numbers)."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Call Directory Extension của Apple không hỗ trợ ký tự đại diện (*) và bị giới hạn bộ nhớ nghiêm ngặt. Đầu số thiếu quá 6 chữ số (từ 10 triệu số trở lên) sẽ bị iOS ngắt. Hãy chọn đầu số thiếu tối đa 6 chữ số khi chặn (1.000.000 số) hoặc 5 chữ số khi gắn nhãn (100.000 số)."
+          }
+        }
+      }
+    },
+    "FAQ 3 Q" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "3. Why is there a limit on prefix length?"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "3. Vì sao đầu số bị giới hạn tối đa 1.000.000 số?"
+          }
+        }
+      }
+    },
+    "FAQ 4 A" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\"Block Call\" rejects matching incoming calls automatically. \"Caller ID\" lets the phone ring normally while displaying your custom label (e.g. Delivery, Spam) under the caller's number."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\"Chặn cuộc gọi\" sẽ tự động từ chối cuộc gọi đến. \"Gắn nhãn (Caller ID)\" vẫn cho đổ chuông bình thường nhưng hiện dòng nhãn cảnh báo (VD: Shipper, Quảng cáo) ngay dưới số điện thoại."
+          }
+        }
+      }
+    },
+    "FAQ 4 Q" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "4. What is the difference between Block Call and Caller ID?"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "4. Chặn cuộc gọi và Gắn nhãn (Caller ID) khác nhau thế nào?"
+          }
+        }
+      }
+    },
+    "FAQ 5 A" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No. For user privacy, Apple does not allow third-party apps to access call history or receive notifications when a call is blocked. Caller Guard works 100% offline and stores all rules locally on your device."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Không. Vì quyền riêng tư, Apple không cho phép app bên thứ ba đọc lịch sử cuộc gọi hoặc nhận thông báo khi cuộc gọi bị chặn. Caller Guard hoạt động 100% ngoại tuyến và chỉ lưu dữ liệu trên máy của bạn."
+          }
+        }
+      }
+    },
+    "FAQ 5 Q" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "5. Can the app show a log of blocked calls?"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "5. App có xem được danh sách cuộc gọi đã bị chặn không?"
+          }
+        }
+      }
+    },
+    "General" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "General"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chung"
+          }
+        }
+      }
+    },
+    "Import Backup" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Import Backup (JSON)"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nhập sao lưu (JSON)"
+          }
+        }
+      }
+    },
+    "Import failed: %@" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Import failed: %@"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nhập sao lưu thất bại: %@"
+          }
+        }
+      }
+    },
+    "Imported %lld new rules." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Imported %lld new rules."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đã nhập thêm %lld quy tắc mới."
+          }
+        }
+      }
+    },
+    "Information" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Information"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thông tin"
+          }
+        }
+      }
+    },
+    "Keyword" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keyword"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Từ khoá"
+          }
+        }
+      }
+    },
+    "Keyword (e.g. loan, casino)" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keyword (e.g. loan, casino)"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Từ khoá (VD: vay vốn, cá cược)"
+          }
+        }
+      }
+    },
+    "Label shown on incoming calls (e.g. Spam)" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Label shown on incoming calls (e.g. Spam)"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nhãn hiện khi có cuộc gọi đến (VD: Quảng cáo)"
+          }
+        }
+      }
+    },
+    "Language" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ngôn ngữ"
+          }
+        }
+      }
+    },
+    "Later" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Later"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Để sau"
+          }
+        }
+      }
+    },
+    "Light" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sáng"
+          }
+        }
+      }
+    },
+    "Loaded in iOS: %lld numbers" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đã nạp vào iOS: %lld số"
+          }
+        }
+      }
+    },
+    "Manage in Phone Settings" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tắt / Quản lý trong Cài đặt Điện thoại"
+          }
+        }
+      }
+    },
+    "Matches regardless of uppercase or Vietnamese accents." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Matches regardless of uppercase or diacritics."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tự khớp không phân biệt chữ hoa, chữ thường hay dấu tiếng Việt."
+          }
+        }
+      }
+    },
+    "No Blocked Numbers" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chưa có số bị chặn"
+          }
+        }
+      }
+    },
+    "No SMS Filters" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No SMS Filters"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chưa có bộ lọc SMS"
+          }
+        }
+      }
+    },
+    "Note (Optional)" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Note (Optional)"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ghi chú (Tuỳ chọn)"
+          }
+        }
+      }
+    },
+    "Number" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Số điện thoại"
+          }
+        }
+      }
+    },
+    "One number per line" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "One number per line"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mỗi dòng một số điện thoại"
+          }
+        }
+      }
+    },
+    "Open Phone Settings" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open Phone Settings"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mở Cài đặt Điện thoại"
+          }
+        }
+      }
+    },
+    "Open Settings" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open Settings"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mở Cài đặt"
+          }
+        }
+      }
+    },
+    "Phone number (e.g. 0901234567 or +84901234567)" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Số điện thoại (VD: 0901234567 hoặc +84901234567)"
+          }
+        }
+      }
+    },
+    "Prefix" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đầu số"
+          }
+        }
+      }
+    },
+    "Prefix · %lld digits total" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đầu số · tổng %lld chữ số"
+          }
+        }
+      }
+    },
+    "Prefix (e.g. 09012 or 849012)" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đầu số (VD: 09012 hoặc 849012)"
+          }
+        }
+      }
+    },
+    "Preview" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Preview"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xem trước"
+          }
+        }
+      }
+    },
+    "Quick paste from clipboard" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quick paste from clipboard"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dán nhanh từ bộ nhớ tạm"
+          }
+        }
+      }
+    },
+    "Reason or note (e.g. Real estate spam)" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reason or note (e.g. Real estate spam)"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lý do hoặc ghi chú (VD: Spam bất động sản)"
+          }
+        }
+      }
+    },
+    "Reload failed: %@" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tải lại thất bại: %@"
+          }
+        }
+      }
+    },
+    "Save" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Save"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lưu"
+          }
+        }
+      }
+    },
+    "Search blocked numbers" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Search blocked numbers"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tìm số đã chặn"
+          }
+        }
+      }
+    },
+    "Search SMS filters" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Search SMS filters"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tìm bộ lọc SMS"
+          }
+        }
+      }
+    },
+    "Sender" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sender"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Người gửi"
+          }
+        }
+      }
+    },
+    "Sender name or number (e.g. 09012, Promo)" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sender name or number (e.g. 09012, Promo)"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tên hoặc số người gửi (VD: 09012, QuangCao)"
+          }
+        }
+      }
+    },
+    "Settings" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cài đặt"
+          }
+        }
+      }
+    },
+    "SMS Filter" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SMS Filter"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lọc SMS"
+          }
+        }
+      }
+    },
+    "SMS Filter Rules" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SMS Filter Rules"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quy tắc lọc SMS"
+          }
+        }
+      }
+    },
+    "Status" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Status"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trạng thái"
+          }
+        }
+      }
+    },
+    "Status unknown (use a real iPhone, not the simulator)" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Không rõ trạng thái (hãy dùng iPhone thật, không dùng Simulator)"
+          }
+        }
+      }
+    },
+    "System" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Theo hệ thống"
+          }
+        }
+      }
+    },
+    "Terms of Use" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Terms of Use"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Điều khoản sử dụng"
+          }
+        }
+      }
+    },
+    "Terms section 1 body" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This app uses Apple's Call Directory Extension to block or label (Caller ID) incoming calls matching the phone numbers and prefixes you configure. You must enable Caller Guard in iOS Settings > Apps > Phone > Call Blocking & Identification for blocking and caller identification to take effect."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ứng dụng sử dụng Call Directory Extension của Apple để chặn hoặc gắn nhãn nhận diện (Caller ID) các cuộc gọi đến khớp với số điện thoại và đầu số bạn cấu hình. Bạn cần bật Caller Guard trong Cài đặt > Ứng dụng > Điện thoại > Chặn cuộc gọi & Nhận dạng để tính năng có hiệu lực."
+          }
+        }
+      }
+    },
+    "Terms section 1 title" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1. Purpose"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1. Mục đích sử dụng"
+          }
+        }
+      }
+    },
+    "Terms section 2 body" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your block list is stored strictly on your device and shared only with this app's Call Directory Extension. We do not collect, transmit, or share your phone numbers, call logs, or any personal information."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Danh sách số chặn được lưu hoàn toàn trên thiết bị của bạn và chỉ chia sẻ nội bộ với phần mở rộng chặn cuộc gọi của ứng dụng. Chúng tôi không thu thập, truyền tải hay chia sẻ số điện thoại, lịch sử cuộc gọi hoặc bất kỳ dữ liệu cá nhân nào."
+          }
+        }
+      }
+    },
+    "Terms section 2 title" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "2. Privacy"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "2. Quyền riêng tư"
+          }
+        }
+      }
+    },
+    "Terms section 3 body" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You are solely responsible for the numbers, prefixes, and labels you configure. Blocking broad prefixes may prevent important calls from reaching you. Prefix ranges are capped (up to 1,000,000 numbers for blocking and 100,000 for Caller ID) to comply with iOS memory limits."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bạn hoàn toàn chịu trách nhiệm đối với các số điện thoại, đầu số và nhãn nhận diện mà mình thiết lập. Việc chặn đầu số quá rộng có thể làm lỡ các cuộc gọi quan trọng. Độ rộng đầu số được giới hạn (tối đa 1.000.000 số khi chặn và 100.000 số khi gắn nhãn) để phù hợp với giới hạn bộ nhớ của iOS."
+          }
+        }
+      }
+    },
+    "Terms section 3 title" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "3. User Responsibility"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "3. Trách nhiệm người dùng"
+          }
+        }
+      }
+    },
+    "Terms section 4 body" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The application is provided \"as is\" without warranties of any kind. We are not liable for missed calls, unblocked spam calls, or system-level behavior of iOS."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ứng dụng được cung cấp theo nguyên trạng (\"as is\") và không kèm theo bất kỳ bảo đảm nào. Chúng tôi không chịu trách nhiệm đối với các cuộc gọi bị nhỡ, cuộc gọi rác chưa được chặn hoặc cơ chế hoạt động ở cấp hệ điều hành iOS."
+          }
+        }
+      }
+    },
+    "Terms section 4 title" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "4. Disclaimer"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "4. Miễn trừ trách nhiệm"
+          }
+        }
+      }
+    },
+    "Theme" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Giao diện"
+          }
+        }
+      }
+    },
+    "This rule already exists in your list." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This rule already exists in your list."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quy tắc này đã có trong danh sách."
+          }
+        }
+      }
+    },
+    "Too broad: Caller ID prefix allows at most 5 missing digits (100,000 numbers)." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Too broad: Caller ID prefix allows at most 5 missing digits (100,000 numbers)."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quá rộng: đầu số gắn nhãn chỉ tối đa 5 chữ số còn thiếu (100.000 số)."
+          }
+        }
+      }
+    },
+    "Too broad: use at most 6 missing digits (1,000,000 numbers)." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quá rộng: chỉ tối đa 6 chữ số còn thiếu (1.000.000 số)."
+          }
+        }
+      }
+    },
+    "Total digits must be greater than prefix length (%lld)." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tổng số chữ số phải lớn hơn độ dài đầu số (%lld)."
+          }
+        }
+      }
+    },
+    "Total E.164 digits: %lld" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tổng chữ số chuẩn quốc tế: %lld"
+          }
+        }
+      }
+    },
+    "Type" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Loại"
+          }
+        }
+      }
+    },
+    "Updated (+%lld / -%lld)" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đã cập nhật (+%1$lld / -%2$lld)"
+          }
+        }
+      }
+    },
+    "Version %@" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Version %@"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Phiên bản %@"
+          }
+        }
+      }
+    },
+    "VN mobile = 11 digits (+84 + 9 digits), VN landline = 12 digits." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Di động VN = 11 số (+84 + 9 số), máy bàn VN = 12 số."
+          }
+        }
+      }
+    },
+    "Will block: +%@" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sẽ chặn: +%@"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}
